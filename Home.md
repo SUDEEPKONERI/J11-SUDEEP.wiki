@@ -2,12 +2,9 @@
 
 | |OBJECTIVES|FUNCTIONS|CONSTRAINTS| 
 |-|----------|---------|-----------|
-|1.|Fully Automatic|when I was were|****
-|2.|User Freindly|
-|3.|
-
-
-
+|1.|Efficient|Fully Automatic|Budget Frendily|
+|2.|User Freindly|high vibr|
+|3.|easily accessible|
 
 
 
